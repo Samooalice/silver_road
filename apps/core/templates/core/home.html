@@ -1,0 +1,226 @@
+{% extends 'core/base.html' %}
+
+{% block title %}실버로드 - 요양산업 통합 플랫폼{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="bg-gradient-to-r from-primary to-primary-700 text-white py-20">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                요양산업의 미래를<br>실버로드와 함께
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-primary-100">
+                창업부터 운영까지 원스톱 솔루션
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="{% url 'contacts:consultation' %}" class="inline-flex items-center justify-center px-8 py-4 bg-secondary text-white font-bold rounded-lg hover:bg-secondary-600 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                    무료 상담 신청
+                    <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                </a>
+                <a href="#solutions" class="inline-flex items-center justify-center px-8 py-4 bg-white text-primary font-bold rounded-lg hover:bg-gray-100 transition-all duration-200 shadow-lg">
+                    솔루션 알아보기
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trust Indicators -->
+{% if site_settings %}
+<section class="py-12 bg-gray-50">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div>
+                <div class="text-4xl font-bold text-primary mb-2">{{ site_settings.total_facilities|default:"27,000" }}+</div>
+                <div class="text-gray-600">전국 요양시설</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-secondary mb-2">{{ site_settings.permit_reduction|default:"65" }}%</div>
+                <div class="text-gray-600">인허가 기간 단축</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-accent mb-2">{{ site_settings.investment_match_rate|default:"78" }}%</div>
+                <div class="text-gray-600">투자 매칭 성공률</div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endif %}
+
+<!-- Target Segments -->
+<section id="solutions" class="py-20">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                누구를 위한 서비스인가요?
+            </h2>
+            <p class="text-xl text-gray-600">
+                요양산업의 모든 단계를 지원합니다
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Entrepreneur Card -->
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow duration-300">
+                <div class="text-4xl mb-4">🚀</div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">예비 창업자</h3>
+                <p class="text-gray-600 mb-6">
+                    요양원 설립의 모든 과정을 처음부터 끝까지 함께합니다
+                </p>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">입지 분석</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">인허가 지원</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">자금 조달</span>
+                    </li>
+                </ul>
+                <a href="#" class="text-primary font-semibold hover:text-primary-700 flex items-center">
+                    자세히 보기
+                    <svg class="ml-1 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Operator Card -->
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow duration-300">
+                <div class="text-4xl mb-4">⚙️</div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">시설 운영자</h3>
+                <p class="text-gray-600 mb-6">
+                    스마트한 운영 관리로 효율성을 극대화합니다
+                </p>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">공단평가 대비</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">직원 관리</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">재무 분석</span>
+                    </li>
+                </ul>
+                <a href="#" class="text-primary font-semibold hover:text-primary-700 flex items-center">
+                    자세히 보기
+                    <svg class="ml-1 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Investor Card -->
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow duration-300">
+                <div class="text-4xl mb-4">💰</div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">투자자</h3>
+                <p class="text-gray-600 mb-6">
+                    데이터 기반의 투자 기회를 발견하세요
+                </p>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">수익성 분석</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">시장 조사</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">투자 매칭</span>
+                    </li>
+                </ul>
+                <a href="#" class="text-primary font-semibold hover:text-primary-700 flex items-center">
+                    자세히 보기
+                    <svg class="ml-1 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Public Sector Card -->
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow duration-300">
+                <div class="text-4xl mb-4">🏛️</div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">공공기관</h3>
+                <p class="text-gray-600 mb-6">
+                    정책과 연계된 지역 복지 인프라 구축
+                </p>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">정책 연계</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">지역 개발</span>
+                    </li>
+                    <li class="flex items-start">
+                        <svg class="h-5 w-5 text-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                        </svg>
+                        <span class="text-sm">데이터 분석</span>
+                    </li>
+                </ul>
+                <a href="#" class="text-primary font-semibold hover:text-primary-700 flex items-center">
+                    자세히 보기
+                    <svg class="ml-1 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-20 bg-primary text-white">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">
+            지금 바로 시작하세요
+        </h2>
+        <p class="text-xl mb-8 text-primary-100">
+            전문가 상담을 통해 최적의 솔루션을 찾아드립니다
+        </p>
+        <a href="{% url 'contacts:consultation' %}" class="inline-flex items-center px-8 py-4 bg-secondary text-white font-bold rounded-lg hover:bg-secondary-600 transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+            무료 상담 신청하기
+            <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+            </svg>
+        </a>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv:*)",
+      "Bash(venvScriptsactivate)",
+      "Bash(pip install:*)",
+      "Bash(. venv/Scripts/activate)",
+      "Bash(django-admin startproject:*)",
+      "Bash(python manage.py migrate:*)",
+      "Bash(python manage.py makemigrations:*)",
+      "Bash(python manage.py createsuperuser:*)",
+      "Bash(python manage.py shell:*)",
+      "Bash(python manage.py runserver:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

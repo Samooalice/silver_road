@@ -1,0 +1,35 @@
+# Core Django packages
+Django==4.2.9
+psycopg2-binary==2.9.9
+python-dotenv==1.0.0
+
+# Django extensions
+django-extensions==3.2.3
+django-debug-toolbar==4.2.0
+
+# Database
+dj-database-url==2.1.0
+
+# Static files & Media
+Pillow==10.1.0
+whitenoise==6.6.0
+
+# Forms
+django-crispy-forms==2.1
+crispy-tailwind==1.0.3
+
+# SEO & Meta
+django-meta==2.3.0
+django-robots==6.1
+django-sitemap==2.3
+
+# Utilities
+python-slugify==8.0.1
+django-environ==0.11.2
+
+# Date/Time
+pytz==2023.3
+
+# Content
+django-ckeditor==6.7.0
+django-markdownx==4.0.2
